@@ -373,4 +373,5 @@ For support, email support@collegetracker.com or open an issue on GitHub.
 **Happy Tracking! 🎓**
 #   c o l l e g e - i n t e r n s h i p - a n d - s t u d e n t - p r o j e c t - t r a c k i n g  
  #   c o l l e g e - i n t e r n s h i p - a n d - s t u d e n t - p r o j e c t - t r a c k i n g  
+ #   c o l l e g e - i n t e r n s h i p - a n d - s t u d e n t - p r o j e c t - t r a c k i n g  
  
